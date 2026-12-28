@@ -1,0 +1,23 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #111827;
+    color: #f9fafb;
+    font-family: sans-serif;
+}
+
+main {
+    max-width: 600px;
+    padding: 40px;
+}
+
+button {
+    padding: 10px 16px;
+    cursor: pointer;
+}
